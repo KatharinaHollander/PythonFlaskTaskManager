@@ -1,0 +1,44 @@
+
+@baseUrl = http://localhost:5000
+
+### READ ALL:
+GET {{baseUrl}}/tasks
+Accept: application/json
+
+###
+
+### CREATE:
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+    "title": "go to the movies w mom",
+    "done": false
+}
+
+###
+
+### READ ONE:
+GET {{baseUrl}}/tasks/4
+Accept: application/json
+
+###
+
+### UPDATE: 
+PUT {{baseUrl}}/tasks/4
+Content-Type: application/json
+
+{
+    "title": "learn for test",
+    "done": true
+}
+
+###
+
+### DELETE: 
+DELETE {{baseUrl}}/tasks/2
+
+###
+
+### Error Test
+GET {{baseUrl}}/tasks/999
